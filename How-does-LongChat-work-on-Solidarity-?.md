@@ -26,7 +26,7 @@ those can then be used in the render(){...} function, in the html`...` part as b
 ...
 ```
 
-So the app-element contains the main element that contains the chatter-element that contains three elements : 
+So the app-element contains the <main-element> that contains the chatter-element that contains three elements : 
 ```
 import './chat-line-element.js'
 import './chats-element.js'
