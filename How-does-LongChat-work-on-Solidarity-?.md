@@ -2,7 +2,7 @@ Welcome to the solidarity wiki!
 
 # Workflow
 
-- When page opens /dist/index.html loads the <app-element></app-element> from /dist/app-base.js.
+- When page opens, /dist/index.html loads the <app-element></app-element> from /dist/app-base.js.
 That app-base.js is a webpack bundled file from the /src/base/app-element.js (see webpackconfig.js)
 
 - The /src/app-element.js imports the other components/elements : 
