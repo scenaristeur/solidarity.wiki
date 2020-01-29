@@ -40,7 +40,7 @@ in the chats-element, a webId is declared
 ```
 this.webId = "https://solidarity.inrupt.net/profile/card#me"
 ```
-then the init() function uses the data function from ldflex ('import data from "@solid/query-ldflex";') to read the pod & get publicTypeIndex then it reads the https://solidarity.inrupt.net/settings/publicTypeIndex.ttl to get all public instances, specifically those add http://www.w3.org/ns/solid/terms#forClass http://www.w3.org/ns/pim/meeting#LongChat.
+then the init() function uses the data function from ldflex ('import data from "@solid/query-ldflex";') to read the pod & get publicTypeIndex then it reads the https://solidarity.inrupt.net/settings/publicTypeIndex.ttl to get all public instances, specifically those corresponding to http://www.w3.org/ns/solid/terms#forClass http://www.w3.org/ns/pim/meeting#LongChat.
 
 it fills the this.pod.instances array that is displayed in the render function with a map to loop over each instance :
 
